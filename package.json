@@ -1,0 +1,28 @@
+{
+  "name": "ghl-social-scheduler",
+  "version": "1.0.0",
+  "description": "Claude Code skill to schedule social media posts to GoHighLevel via HTML → PNG → GHL pipeline",
+  "main": "scripts/schedule-posts.js",
+  "scripts": {
+    "screenshot": "node scripts/screenshot-posts.js",
+    "upload": "node scripts/upload-media.js",
+    "schedule": "node scripts/schedule-posts.js"
+  },
+  "keywords": [
+    "ghl",
+    "highlevel",
+    "social-media",
+    "claude-code",
+    "skill",
+    "scheduler",
+    "puppeteer"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "puppeteer": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
