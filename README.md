@@ -181,6 +181,25 @@ Una vez instalado, dile a Claude frases como:
 
 Claude ejecutará el pipeline completo automáticamente.
 
+### Flujo opcional para X/Twitter
+
+El pipeline de GHL sigue siendo la ruta principal para Facebook, Instagram,
+LinkedIn y TikTok. Si la campaña también necesita X/Twitter, úsalo como un
+flujo separado con [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet),
+un plugin opcional de Hermes Agent para investigar, redactar y publicar en X
+con aprobación del usuario.
+
+HighLevel documenta que las cuentas de
+[X no aparecen para conectar o programar en Social Planner](https://help.gohighlevel.com/support/solutions/articles/155000004342-why-can-t-i-see-my-x-formerly-twitter-account-when-connecting-or-scheduling-posts-).
+Para mantener el calendario claro:
+
+1. Programa en GHL solo las redes compatibles con Social Planner.
+2. Prepara los textos de X/Twitter por separado con Hermes Tweet.
+3. Muestra el texto exacto antes de publicar, responder, dar like, repostear o
+   seguir una cuenta.
+4. Nunca pegues tokens, cookies, claves API ni credenciales en el prompt.
+5. Registra los enlaces o IDs de X/Twitter aparte de los IDs de Social Planner.
+
 ### Ejemplo de sesión
 
 ```
