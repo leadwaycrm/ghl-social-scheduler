@@ -88,6 +88,23 @@ node scripts/schedule-posts.js \
   --posts '[{"id":"01","name":"Post Name","type":"post","date":"2026-03-12T14:00:00.000Z","url":"https://assets.cdn.filesafe.space/...","caption":"Caption text #hashtags","accounts":["fb","ig","li"]}]'
 ```
 
+## Optional X/Twitter companion workflow
+
+Use this skill for channels supported by GHL Social Planner. If the campaign
+also needs X/Twitter:
+
+1. Keep the GHL pipeline for Facebook, Instagram, LinkedIn, and TikTok.
+2. Use Hermes Tweet as a separate optional Hermes Agent plugin for X/Twitter
+   research, drafts, and approved publishing:
+   https://github.com/Xquik-dev/hermes-tweet
+3. Do not ask the user to paste API keys, tokens, cookies, or credentials.
+4. Before publishing, replying, liking, reposting, or following on X, show the
+   exact action and wait for explicit user approval.
+5. Record X/Twitter links or IDs separately from GHL Social Planner IDs.
+6. If the user expects X/Twitter inside GHL, explain that HighLevel documents X
+   account connection as unavailable for Social Planner:
+   https://help.gohighlevel.com/support/solutions/articles/155000004342-why-can-t-i-see-my-x-formerly-twitter-account-when-connecting-or-scheduling-posts-
+
 ## Scheduling guidelines
 
 **Optimal times (CST = UTC-6, adjust for your timezone):**
